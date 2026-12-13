@@ -1,0 +1,15 @@
+data.xlsx
+data/
+results/
+logs/
+*.npy
+*.bin
+*.faiss
+*.pkl
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
